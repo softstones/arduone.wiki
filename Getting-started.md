@@ -5,3 +5,9 @@ You ordered a ArduOne from while1.eu, this wiki page will explain how to get sta
 The ArduOne is powered via 2.1mm barrel jack, the board should run on 5V DC. Every ArduOne is delivered with a USB to barrel jack cable, to make programming from a computer easy, so no need for a separate power supply.
 ## Serial
 The development board is equipped with a RS232 port (DB9-male) for programming. Connect this to a computer either directly, or by using a USB to RS232 adapter cable. 
+
+# Toolchain
+The ArduOne can be programmed via the built in serial port, no separate programming devices are needed. In order to program the ArduOne on a PC, you'll need the following applications:
+* Small Device C Compiler (SDCC)
+* TextPad
+* FlashMagic 
