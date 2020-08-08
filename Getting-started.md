@@ -26,4 +26,5 @@ The executable is stored in a directory called "4.0.0" for example, and is calle
 ![](https://raw.githubusercontent.com/softstones/arduone/master/pictures/sdcc-checkbox.PNG)
 
 3. Click Finish.
-4. Open a terminal (hit windows key + R, and type: cmd.exe, hit enter) and type `sdcc -v`. If installation was successful, this command should display the installed modules and the SDCC version number.  
+4. Open a terminal (hit windows key + R, and type: cmd.exe, hit enter) and type `sdcc -v`. If installation was successful, this command should display the installed modules and the SDCC version number, like this:
+![](https://raw.githubusercontent.com/softstones/arduone/master/pictures/sdcc-check_version.PNG)
