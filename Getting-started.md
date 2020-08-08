@@ -1,4 +1,4 @@
-You ordered a ArduOne from while1.eu, this wiki page will explain how to get started with this development board: the physical connections and the toolchain.
+You ordered a ArduOne from while1.eu, this wiki page will explain how to get started with this development board: the physical connections and the toolchain. After following this tutorial, you should be able to blink an LED with the ArduOne (the embedded equivalent of a 'Hello, World!' program).
 
 # Physical Connections
 ## Power
