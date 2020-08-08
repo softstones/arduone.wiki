@@ -22,4 +22,4 @@ Installation of the applications is straightforward.
 
 The executable is stored in a directory called "4.0.0" for example, and is called something like "sdcc-4.0.0-x64-setup.exe" do not use the versions with "-rc" in the executable name.
 
-2. Run the executable 
+2. Run the install wizard, standard options are fine. In the final step, make sure the checkbox add to path is checked.
