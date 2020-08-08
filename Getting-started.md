@@ -17,5 +17,6 @@ We use TextPad as a code editor to create and edit our .c programs, SDCC turns o
 Installation of the applications is straightforward.
 ### SDCC
 Download the newest executable (.exe) here:
-https://sourceforge.net/projects/sdcc/files/sdcc-win64/ (64 bit)
-https://sourceforge.net/projects/sdcc/files/sdcc-win32/ (32 bit)
+* https://sourceforge.net/projects/sdcc/files/sdcc-win64/ (64 bit)
+* https://sourceforge.net/projects/sdcc/files/sdcc-win32/ (32 bit)
+
