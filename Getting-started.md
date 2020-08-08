@@ -22,5 +22,8 @@ Installation of the applications is straightforward.
 
 The executable is stored in a directory called "4.0.0" for example, and is called something like "sdcc-4.0.0-x64-setup.exe" do not use the versions with "-rc" in the executable name.
 
-2. Run the install wizard, standard options are fine. In the final step, make sure the checkbox add to path is checked.
+2. Run the install wizard, standard options are fine. In the second last step, make sure the checkbox add to path is checked.
 ![](https://raw.githubusercontent.com/softstones/arduone/master/pictures/sdcc-checkbox.PNG)
+
+3. Click Finish.
+4. Open a terminal (hit windows key + R, and type: cmd.exe, hit enter) and type `sdcc -v`. If installation was successful, this command should display the installed modules and the SDCC version number.  
