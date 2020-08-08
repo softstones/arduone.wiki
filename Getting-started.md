@@ -1,5 +1,7 @@
 You ordered a ArduOne from while1.eu, this wiki page will explain how to get started with this development board: the physical connections and the toolchain.
 
-# toolchain
-## toolchain
-### toolchain
+# Physical Connections
+## Power
+The ArduOne is powered via 2.1mm barrel jack, the board should run on 5V DC. Every ArduOne is delivered with a USB to barrel jack cable, to make programming from a computer easy, so no need for a separate power supply.
+## Serial
+The development board is equipped with a RS232 port (DB9-male) for programming. Connect this to a computer either directly, or by using a USB to RS232 adapter cable. 
