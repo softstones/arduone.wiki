@@ -11,5 +11,6 @@ The ArduOne can be programmed via the built in serial port, no separate programm
 * SDCC (Small Device C Compiler)
 * TextPad
 * FlashMagic 
+
 We use TextPad as a code editor to create our .c program, SDCC turns our .c program into a .hex file. FlashMagic burn the .hex file onto the ArduOne.
 ## SDCC
