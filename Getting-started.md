@@ -20,3 +20,4 @@ Download the newest executable (.exe) here:
 * https://sourceforge.net/projects/sdcc/files/sdcc-win64/ (64 bit)
 * https://sourceforge.net/projects/sdcc/files/sdcc-win32/ (32 bit)
 
+The executable is stored in a directory called "4.0.0" for example, and is called something like "sdcc-4.0.0-x64-setup.exe" do not use the versions with "-rc" in the executable name.
