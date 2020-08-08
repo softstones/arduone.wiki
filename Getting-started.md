@@ -8,6 +8,8 @@ The development board is equipped with a RS232 port (DB9-male) for programming. 
 
 # Toolchain
 The ArduOne can be programmed via the built in serial port, no separate programming devices are needed. In order to program the ArduOne on a PC, you'll need the following applications:
-* Small Device C Compiler (SDCC)
+* SDCC (Small Device C Compiler)
 * TextPad
 * FlashMagic 
+We use TextPad as a code editor to create our .c program, SDCC turns our .c program into a .hex file. FlashMagic burn the .hex file onto the ArduOne.
+## SDCC
