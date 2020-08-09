@@ -33,4 +33,4 @@ The executable is stored in a directory called "4.0.0" for example, and is calle
 Download and install the appropriate version. Executables can be found here: https://www.textpad.com/download.
 
 ### FlashMagic
-Download and install using the wizard. The executable can be found here: https://www.flashmagictool.com/.
+Download and install the classic version (v11.20) using the wizard, the newer versions don't support the 8051. The executable can be found here: https://www.flashmagictool.com/download.html&d=11.20/FlashMagic.exe.
