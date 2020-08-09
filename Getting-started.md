@@ -28,3 +28,6 @@ The executable is stored in a directory called "4.0.0" for example, and is calle
 3. Click Finish.
 4. Open a terminal (hit windows key + R, and type: cmd.exe, hit enter) and type `sdcc -v`. If installation was successful, this command should display the installed modules and the SDCC version number, like this:
 ![](https://raw.githubusercontent.com/softstones/arduone/master/pictures/sdcc-check_version.PNG)
+
+### TextPad
+Download and install the appropriate version. Executables can be found here: https://www.textpad.com/download.
