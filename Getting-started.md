@@ -31,3 +31,6 @@ The executable is stored in a directory called "4.0.0" for example, and is calle
 
 ### TextPad
 Download and install the appropriate version. Executables can be found here: https://www.textpad.com/download.
+
+### FlashMagic
+Download and install using the wizard. The executable can be found here: https://www.flashmagictool.com/.
