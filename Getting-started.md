@@ -19,7 +19,7 @@ The work flow is as follows: we create a .c file in our text editor, then we'll 
 Installation of the applications is straightforward.
 
 ### Text editor
-There are many text editors available, the easiest is to use a text editor with a built in command window, but you're free to use any text editor. For this example I'll use Visual Studio Code (download here: https://code.visualstudio.com/) and run the install wizard, default options are fine.
+There are many text editors available, the easiest is to use a text editor with a built in command window, but you're free to use any text editor. For this example I'll use Visual Studio Code (VSC) (download here: https://code.visualstudio.com/) and run the install wizard, default options are fine.
 ### SDCC
 Download the newest executable (.exe) here:
 * https://sourceforge.net/projects/sdcc/files/sdcc-win64/ (64 bit)
@@ -39,4 +39,11 @@ Download and install the classic version (v11.20) using the wizard, the newer ve
 6. In the 'Environment Variables' click the 'Ok' button.
 7. In the 'System Properties' window, click the 'Ok' button.
 8. Reboot the computer.
-9. Open a Command Promt (Win+R > cmd.exe > hit enter), type 'make' and hit enter. That should look like this: If it doesn't look like this, the path variable was not set correctly.    
+9. Open a Command Promt (Win+R > cmd.exe > hit enter), type 'make' and hit enter. That should look like this: If it doesn't look like this, the path variable was not set correctly.  
+
+#Flashing our first program
+Now that the tool chain is installed, I'll guide you through the actual programming process.
+1. Clone or copy this repository to your harddrive.
+2. Open Visual Studio Code
+3. Go to 'File' > 'Open Folder' and select the 'hello_world' folder that you cloned from this repository.
+4. In VSC double-click on the 'main.c' and 'Makefile', they are now opened in VSC.      
