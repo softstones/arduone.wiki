@@ -27,4 +27,4 @@ Download the newest executable (.exe) here:
 The executable is found in a directory called "4.0.0" for example, and is called something like "sdcc-4.0.0-x64-setup.exe" do not use the versions with "-rc" in the executable name. Run the install wizard, default options are fine. Make sure to take note of in which directory SDCC is installed.
 
 ### FlashMagic
-Download and install the classic version (v11.20) using the wizard, the newer versions don't support the 8051. The executable can be found here: https://www.flashmagictool.com/download.html&d=11.20/FlashMagic.exe.
+Download and install the classic version (v11.20) using the wizard, the newer versions don't support the 8051. The executable can be found here: https://www.flashmagictool.com/download.html&d=11.20/FlashMagic.exe. Again default options are fine.
