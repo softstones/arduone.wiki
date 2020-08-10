@@ -18,23 +18,13 @@ The work flow is as follows: we create a .c file in our text editor, then we'll 
 Installation of the applications is straightforward.
 
 ### Text editor
-There are many text editors available, the easiest is to use a text editor with a built in command window, but you're free to use any text editor. For this example I'll use Visual Studio Code (download here: [https://code.visualstudio.com/](https://code.visualstudio.com/))
+There are many text editors available, the easiest is to use a text editor with a built in command window, but you're free to use any text editor. For this example I'll use Visual Studio Code (download here: https://code.visualstudio.com/) and run the install wizard, default options are fine.
 ### SDCC
-1. Download the newest executable (.exe) here:
+Download the newest executable (.exe) here:
 * https://sourceforge.net/projects/sdcc/files/sdcc-win64/ (64 bit)
 * https://sourceforge.net/projects/sdcc/files/sdcc-win32/ (32 bit)
 
-The executable is stored in a directory called "4.0.0" for example, and is called something like "sdcc-4.0.0-x64-setup.exe" do not use the versions with "-rc" in the executable name.
-
-2. Run the install wizard, standard options are fine. In the second last step, make sure the checkbox add to path is checked.
-![](https://raw.githubusercontent.com/softstones/arduone/master/pictures/sdcc-checkbox.PNG)
-
-3. Click Finish.
-4. Open a terminal (hit windows key + R, and type: cmd.exe, hit enter) and type `sdcc -v`. If installation was successful, this command should display the installed modules and the SDCC version number, like this:
-![](https://raw.githubusercontent.com/softstones/arduone/master/pictures/sdcc-check_version.PNG)
-
-### TextPad
-Download and install the appropriate version. Executables can be found here: https://www.textpad.com/download.
+The executable is found in a directory called "4.0.0" for example, and is called something like "sdcc-4.0.0-x64-setup.exe" do not use the versions with "-rc" in the executable name. Run the install wizard, default options are fine. Make sure to take note of in which directory SDCC is installed.
 
 ### FlashMagic
 Download and install the classic version (v11.20) using the wizard, the newer versions don't support the 8051. The executable can be found here: https://www.flashmagictool.com/download.html&d=11.20/FlashMagic.exe.
