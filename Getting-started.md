@@ -31,4 +31,12 @@ The executable is found in a directory called "4.0.0" for example, and is called
 Download and install the classic version (v11.20) using the wizard, the newer versions don't support the 8051. The executable can be found here: https://www.flashmagictool.com/download.html&d=11.20/FlashMagic.exe. Again default options are fine.
 
 ### GNUwin32
-Download and install the "Complete package, except sources" from here: http://gnuwin32.sourceforge.net/packages/make.htm. Default options are fine.
+1. Download and install the "Complete package, except sources" from here: http://gnuwin32.sourceforge.net/packages/make.htm. Default options are fine. Take note of where GNUwin32 is installed.
+2. Add the directory where GNUwin32 installed `make.exe` (usually: `C:/Program Files (x86)/GnuWin32/bin`) to PATH.
+3. Go to Control Panel > System > Advanced system settings > ('Advanced' tab) > Environment Variables
+4. The bottom part of the window is called 'System variables', click on the 'Path' line on the bottom part of the window, and select edit on the bottom part of the window.
+5. This brings up the 'Edit environment variable' window, click on an empty line and type the path to the make.exe directory (usually: `C:/Program Files (x86)/GnuWin32/bin`). After typing, hit enter, and click the 'Ok' button.
+6. In the 'Environment Variables' click the 'Ok' button.
+7. In the 'System Properties' window, click the 'Ok' button.
+8. Reboot the computer.
+9. Open a Command Promt (Win+R > cmd.exe > hit enter), type 'make' and hit enter. That should look like this: If it doesn't look like this, the path variable was not set correctly.    
