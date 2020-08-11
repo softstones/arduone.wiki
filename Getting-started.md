@@ -20,7 +20,7 @@ The ArduOne can be programmed via the built in serial port, no separate programm
 * FlashMagic (FM)
 * GnuWin32 (Make for Windows)
 
-The work flow is as follows: we create a .c file in our text editor, then we'll compile the .c file with SDCC into a .ihx file (Intel HEX) and lastly with FM we'll flash the .ihx file to the ArduOne. This process is automated by using a Makefile.
+The work flow is as follows: we create a .c file in our text editor, then we'll compile the .c file with SDCC into a .ihx file (Intel HEX) and lastly with FM we'll flash the .ihx file to the ArduOne. This process is automated by using Make with a Makefile.
 
 ## Installation
 Installation of the applications is straightforward.
@@ -39,14 +39,19 @@ Download and install the classic version (v11.20) using the wizard, the newer ve
 
 ### GNUwin32
 1. Download and install the "Complete package, except sources" from here: http://gnuwin32.sourceforge.net/packages/make.htm. Default options are fine. Take note of where GNUwin32 is installed.
-2. Add the directory where GNUwin32 installed `make.exe` (usually: `C:/Program Files (x86)/GnuWin32/bin`) to PATH. If you don't know how to add a PATH variable, follow steps 3-9 below.
-3. Go to Control Panel > System > Advanced system settings > ('Advanced' tab) > Environment Variables
-4. The bottom part of the window is called 'System variables', click on the 'Path' line on the bottom part of the window, and select edit on the bottom part of the window.
-5. This brings up the 'Edit environment variable' window, click on an empty line and type the path to the make.exe directory (usually: `C:/Program Files (x86)/GnuWin32/bin`). After typing, hit enter, and click the 'Ok' button.
-6. In the 'Environment Variables' click the 'Ok' button.
-7. In the 'System Properties' window, click the 'Ok' button.
-8. Reboot the computer.
-9. Open a Command Promt (Win+R > cmd.exe > hit enter), type 'make' and hit enter. That should look like this: If it doesn't look like this, the path variable was not set correctly.  
+
+### Adding paths to the System Variable PATH
+In order to execute the applications we just installed from the command line, we need to add their paths to the System Variable PATH in Windows. Follow the steps below to do this:
+
+1. Go to Control Panel > System > Advanced system settings > Environment Variables (under the 'Advanced' tab).
+2. The bottom part of the window is called 'System variables', click on the 'Path' line on the bottom part of the window (you might need some scrolling), and select edit on the bottom part of the window. This brings up the 'Edit environment variable' window.
+3. Double click on an empty line and type the path to the `make.exe` directory (usually: `C:/Program Files (x86)/GnuWin32/bin`). After typing the entire path, hit enter. 
+4. Repeat step 3 for SDCC and Flash Magic.
+5. Click the 'Ok' button.
+4. In the 'Environment Variables' window click the 'Ok' button.
+5. In the 'System Properties' window, click the 'Ok' button.
+6. Reboot the computer.
+7. Open a Command Promt (Win+R > cmd.exe > hit enter), and check if the commands 'make', 'sdcc' and 'FM' work. If they don't, PATH was not set correctly.  
 
 # Flashing our first program
 Now that the tool chain is installed, I'll guide you through the actual programming process.
