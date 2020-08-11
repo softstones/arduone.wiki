@@ -26,7 +26,7 @@ The work flow is as follows: we create a .c file in our text editor, then we'll 
 Installation of the applications is straightforward.
 
 ### Text editor
-There are many text editors available, the easiest is to use a text editor with a built in command window, but you're free to use any text editor. For this example I'll use Visual Studio Code (VSC) Download VSC here: https://code.visualstudio.com/ and run the install wizard, default options are fine.
+There are many text editors available, the easiest is to use a text editor with a built in command window, but you're free to use any text editor. For this example I'll use Visual Studio Code (VSC). Download VSC here: https://code.visualstudio.com/ and run the install wizard, default options are fine.
 ### SDCC
 Download the newest executable (.exe) here:
 * https://sourceforge.net/projects/sdcc/files/sdcc-win64/ (64 bit)
@@ -46,7 +46,7 @@ In order to execute the applications we just installed from the command line, we
 1. Go to Control Panel > System > Advanced system settings > Environment Variables (under the 'Advanced' tab).
 2. The bottom part of the window is called 'System variables', click on the 'Path' line on the bottom part of the window (you might need some scrolling), and select edit on the bottom part of the window. This brings up the 'Edit environment variable' window.
 3. Double click on an empty line and type the path to the `make.exe` directory (usually: `C:/Program Files (x86)/GnuWin32/bin`). After typing the entire path, hit enter. 
-4. Repeat step 3 for SDCC and Flash Magic.
+4. Repeat step 3 for SDCC (probably `C:\Program Files\SDCC\bin`) and Flash Magic (probably `C:\Program Files (x86)\Flash Magic`).
 5. Click the 'Ok' button.
 4. In the 'Environment Variables' window click the 'Ok' button.
 5. In the 'System Properties' window, click the 'Ok' button.
@@ -61,5 +61,5 @@ Now that the tool chain is installed, I'll guide you through the actual programm
 4. In VSC double-click on the `main.c` and `Makefile`, they are now opened in VSC.
 5. In the menu bar go to 'Terminal' > 'New Terminal', this will open a PowerShell terminal on the bottom of VCS, with a working directory the same as the current project directory.
 6. In the terminal execute the command `mode`, this will tell us which COM-ports are currently in use. To one of these COM-ports ArduOne will be connected. Take note of this number (e.g. COM6).
-7. Now we're going to edit the `Makefile` with VSC, the top 4 lines are user definable, set `com` to the COM-port number we just found, leave `filename` as is and if the SDCC and/or FlashMagic paths are wrong, edit them accordingly. Hit ctrl+S to save the makefile.
+7. Now we're going to edit the `Makefile` with VSC. Set `com` to the COM-port number we just found (e.g. 6). Hit ctrl+S to save the makefile.
 8. Go to the terminal window, and execute the following command: `make`. This command will compile the C-code, and flash the ArduOne.
