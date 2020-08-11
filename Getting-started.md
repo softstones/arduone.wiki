@@ -45,7 +45,7 @@ In order to execute the applications we just installed from the command line, we
 
 1. Go to Control Panel > System > Advanced system settings > Environment Variables (under the 'Advanced' tab).
 2. The bottom part of the window is called 'System variables', click on the 'Path' line on the bottom part of the window (you might need some scrolling), and select edit on the bottom part of the window. This brings up the 'Edit environment variable' window.
-3. Double click on an empty line and type the path to the `make.exe` directory (usually: `C:/Program Files (x86)/GnuWin32/bin`). After typing the entire path, hit enter. 
+3. Double click on an empty line and type the path to the `make.exe` directory (usually: `C:\Program Files (x86)\GnuWin32\bin`). After typing the entire path, hit enter. 
 4. Repeat step 3 for SDCC (probably `C:\Program Files\SDCC\bin`) and Flash Magic (probably `C:\Program Files (x86)\Flash Magic`).
 5. Click the 'Ok' button.
 4. In the 'Environment Variables' window click the 'Ok' button.
