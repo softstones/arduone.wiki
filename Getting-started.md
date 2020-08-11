@@ -19,7 +19,7 @@ The work flow is as follows: we create a .c file in our text editor, then we'll 
 Installation of the applications is straightforward.
 
 ### Text editor
-There are many text editors available, the easiest is to use a text editor with a built in command window, but you're free to use any text editor. For this example I'll use Visual Studio Code (VSC) (download here: https://code.visualstudio.com/) and run the install wizard, default options are fine.
+There are many text editors available, the easiest is to use a text editor with a built in command window, but you're free to use any text editor. For this example I'll use Visual Studio Code (VSC) Download VSC here: https://code.visualstudio.com/ and run the install wizard, default options are fine.
 ### SDCC
 Download the newest executable (.exe) here:
 * https://sourceforge.net/projects/sdcc/files/sdcc-win64/ (64 bit)
@@ -32,7 +32,7 @@ Download and install the classic version (v11.20) using the wizard, the newer ve
 
 ### GNUwin32
 1. Download and install the "Complete package, except sources" from here: http://gnuwin32.sourceforge.net/packages/make.htm. Default options are fine. Take note of where GNUwin32 is installed.
-2. Add the directory where GNUwin32 installed `make.exe` (usually: `C:/Program Files (x86)/GnuWin32/bin`) to PATH.
+2. Add the directory where GNUwin32 installed `make.exe` (usually: `C:/Program Files (x86)/GnuWin32/bin`) to PATH. If you don't know how to add a PATH variable, follow steps 3-9 below.
 3. Go to Control Panel > System > Advanced system settings > ('Advanced' tab) > Environment Variables
 4. The bottom part of the window is called 'System variables', click on the 'Path' line on the bottom part of the window, and select edit on the bottom part of the window.
 5. This brings up the 'Edit environment variable' window, click on an empty line and type the path to the make.exe directory (usually: `C:/Program Files (x86)/GnuWin32/bin`). After typing, hit enter, and click the 'Ok' button.
