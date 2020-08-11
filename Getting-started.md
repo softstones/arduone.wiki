@@ -1,9 +1,9 @@
-This wiki page will explain how to get started with ArduOne P89C51RD2 development board. the physical connections and the toolchain. Most of the information here is based on the work done by Francisco Fontana (while1.eu).
+This wiki page will explain how to get started with ArduOne P89C51RD2 development board. Most of the information here is based on the work done by Francisco Fontana (while1.eu).
 
 We will discuss:
 * The Physical Connections
-* Setting up the toolchain
-* Flashing your first program.
+* Setting up the tool chain on Windows 10
+* Flashing your first program
 
 After following this tutorial, you should be able to blink an LED with the ArduOne (the embedded equivalent of a 'Hello, World!' program), and have a good starting point for your own projects with ArduOne.
 
@@ -18,9 +18,9 @@ The ArduOne can be programmed via the built in serial port, no separate programm
 * Text editor
 * Small Device C Compiler (SDCC)
 * FlashMagic (FM)
-* GNUwin32 (Make for Windows)
+* GnuWin32 (Make for Windows)
 
-The work flow is as follows: we create a .c file in our text editor, then we'll compile the .c file with SDCC into a .ihx file (Intel HEX) and lastly with FM we'll flash the .ihx file to the ArduOne.
+The work flow is as follows: we create a .c file in our text editor, then we'll compile the .c file with SDCC into a .ihx file (Intel HEX) and lastly with FM we'll flash the .ihx file to the ArduOne. This process is automated by using a Makefile.
 
 ## Installation
 Installation of the applications is straightforward.
