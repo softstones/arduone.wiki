@@ -56,10 +56,15 @@ In order to execute the applications we just installed from the command line, we
 # Flashing our first program
 Now that the tool chain is installed, I'll guide you through the actual programming process.
 1. Clone or copy this repository to your harddrive.
-2. Open Visual Studio Code
+2. Open Visual Studio Code.
 3. In the menu bar go to 'File' > 'Open Folder' and select the 'hello_world' folder that you cloned from this repository.
-4. In VSC double-click on the `main.c` and `Makefile`, they are now opened in VSC.
+4. In VSC, on the left hand side, double-click on `main.c` and `Makefile`, they are now opened in VSC.
 5. In the menu bar go to 'Terminal' > 'New Terminal', this will open a PowerShell terminal on the bottom of VCS, with a working directory the same as the current project directory.
-6. In the terminal execute the command `mode`, this will tell us which COM-ports are currently in use. To one of these COM-ports ArduOne will be connected. Take note of this number (e.g. COM6).
+6. In the terminal execute the command `mode`, this will tell us which COM-ports are currently in use. To one of these COM-ports the ArduOne will be connected. Take note of this number (e.g. COM6).
 7. Now we're going to edit the `Makefile` with VSC. Set `com` to the COM-port number we just found (e.g. 6). Hit ctrl+S to save the makefile.
 8. Go to the terminal window, and execute the following command: `make`. This command will compile the C-code, and flash the ArduOne.
+9. Alternatively you can execute the `make` commands separately to see what's happening, to do this, execute the following commands consecutively:
+  * make compile
+  * make erase
+  * make flash
+  * make clean
