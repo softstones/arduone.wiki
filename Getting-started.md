@@ -41,7 +41,7 @@ Download and install the classic version (v11.20) using the wizard, the newer ve
 8. Reboot the computer.
 9. Open a Command Promt (Win+R > cmd.exe > hit enter), type 'make' and hit enter. That should look like this: If it doesn't look like this, the path variable was not set correctly.  
 
-#Flashing our first program
+# Flashing our first program
 Now that the tool chain is installed, I'll guide you through the actual programming process.
 1. Clone or copy this repository to your harddrive.
 2. Open Visual Studio Code
