@@ -64,8 +64,4 @@ Now that the tool chain is installed, I'll guide you through the actual programm
 6. In the terminal execute the command `mode`, this will tell us which COM-ports are currently in use. To one of these COM-ports the ArduOne will be connected. Take note of this number (e.g. COM6).
 7. Now we're going to edit the `Makefile` with VSC. Set `com` to the COM-port number we just found (e.g. 6). Hit ctrl+S to save the makefile.
 8. Go to the terminal window, and execute the following command: `make`. This command will compile the C-code, and flash the ArduOne.
-9. Alternatively you can execute the `make` commands separately to see what's happening, to do this, execute the following commands consecutively:
-  * make compile
-  * make erase
-  * make flash
-  * make clean
+9. Alternatively you can execute the `make` commands separately to see what's happening, to do this, execute the following commands consecutively: `make compile`, `make erase`, `make flash`and `make clean`. It's also possible to execute the SDCC and FM commands manually from any terminal, FM can even be used with a GUI.
