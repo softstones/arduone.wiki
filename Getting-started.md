@@ -37,21 +37,22 @@ The executable is found in a directory called "4.0.0" for example, and is called
 ### FlashMagic
 Download and install the classic version (v11.20) using the wizard, the newer versions don't support the 8051. The executable can be found here: https://www.flashmagictool.com/download.html&d=11.20/FlashMagic.exe. Again default options are fine.
 
-### GNUwin32
-1. Download and install the "Complete package, except sources" from here: http://gnuwin32.sourceforge.net/packages/make.htm. Default options are fine. Take note of where GNUwin32 is installed.
+### GnuWin32
+Download and install the "Complete package, except sources" from here: http://gnuwin32.sourceforge.net/packages/make.htm. Default options are fine. Take note of where GnuWin32 is installed.
 
 ### Adding paths to the System Variable PATH
 In order to execute the applications we just installed from the command line, we need to add their paths to the System Variable PATH in Windows. Follow the steps below to do this:
 
 1. Go to Control Panel > System > Advanced system settings > Environment Variables (under the 'Advanced' tab).
-2. The bottom part of the window is called 'System variables', click on the 'Path' line on the bottom part of the window (you might need some scrolling), and select edit on the bottom part of the window. This brings up the 'Edit environment variable' window.
-3. Double click on an empty line and type the path to the `make.exe` directory (usually: `C:\Program Files (x86)\GnuWin32\bin`). After typing the entire path, hit enter. 
-4. Repeat step 3 for SDCC (probably `C:\Program Files\SDCC\bin`) and Flash Magic (probably `C:\Program Files (x86)\Flash Magic`).
-5. Click the 'Ok' button.
-4. In the 'Environment Variables' window click the 'Ok' button.
-5. In the 'System Properties' window, click the 'Ok' button.
-6. Reboot the computer.
-7. Open a Command Promt (Win+R > cmd.exe > hit enter), and check if the commands 'make', 'sdcc' and 'FM' work. If they don't, PATH was not set correctly.  
+2. The bottom part of the window is called 'System variables', click on the 'Path' line on the bottom part of the window (you might need some scrolling), and 
+3. Select edit on the bottom part of the window. This brings up the 'Edit environment variable' window.
+4. Double click on an empty line and type the path to the `make.exe` directory (usually: `C:\Program Files (x86)\GnuWin32\bin`). After typing the entire path, hit enter. 
+5. Repeat step 3 for SDCC (probably `C:\Program Files\SDCC\bin`) and Flash Magic (probably `C:\Program Files (x86)\Flash Magic`).
+6. Click the 'Ok' button.
+7. In the 'Environment Variables' window click the 'Ok' button.
+8. In the 'System Properties' window, click the 'Ok' button.
+9. Reboot the computer.
+10. Open a Command Promt (Win+R > cmd.exe > hit enter), and check if the commands 'make', 'sdcc' and 'FM' work. If they don't, PATH was not set correctly.  
 
 # Flashing our first program
 Now that the tool chain is installed, I'll guide you through the actual programming process.
