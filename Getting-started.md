@@ -45,5 +45,9 @@ Download and install the classic version (v11.20) using the wizard, the newer ve
 Now that the tool chain is installed, I'll guide you through the actual programming process.
 1. Clone or copy this repository to your harddrive.
 2. Open Visual Studio Code
-3. Go to 'File' > 'Open Folder' and select the 'hello_world' folder that you cloned from this repository.
-4. In VSC double-click on the 'main.c' and 'Makefile', they are now opened in VSC.      
+3. In the menu bar go to 'File' > 'Open Folder' and select the 'hello_world' folder that you cloned from this repository.
+4. In VSC double-click on the `main.c` and `Makefile`, they are now opened in VSC.
+5. In the menu bar go to 'Terminal' > 'New Terminal', this will open a PowerShell terminal on the bottom of VCS, with a working directory the same as the current project directory.
+6. In the terminal execute the command `mode`, this will tell us which COM-ports are currently in use. To one of these COM-ports ArduOne will be connected. Take note of this number (e.g. COM6).
+7. Now we're going to edit the `Makefile` with VSC, the top 4 lines are user definable, set `com` to the COM-port number we just found, leave `filename` as is and if the SDCC and/or FlashMagic paths are wrong, edit them accordingly. Hit ctrl+S to save the makefile.
+8. Go to the terminal window, and execute the following command: `make`. This command will compile the C-code, and flash the ArduOne.
