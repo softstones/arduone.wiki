@@ -1,4 +1,11 @@
-You ordered a ArduOne from while1.eu, this wiki page will explain how to get started with this development board: the physical connections and the toolchain. After following this tutorial, you should be able to blink an LED with the ArduOne (the embedded equivalent of a 'Hello, World!' program). Most of the information here is based on the work done by Francisco Fontana (while1.eu).
+This wiki page will explain how to get started with ArduOne P89C51RD2 development board. the physical connections and the toolchain. Most of the information here is based on the work done by Francisco Fontana (while1.eu).
+
+We will discuss:
+* The Physical Connections
+* Setting up the toolchain
+* Flashing your first program.
+
+After following this tutorial, you should be able to blink an LED with the ArduOne (the embedded equivalent of a 'Hello, World!' program), and have a good starting point for your own projects with ArduOne.
 
 # Physical Connections
 ## Power
