@@ -5,7 +5,7 @@ We will discuss:
 * Setting up the tool chain on Windows 10
 * Flashing your first program
 
-After following this tutorial, you should be able to blink an LED with the ArduOne (the embedded equivalent of a 'Hello, World!' program), and have a good starting point for your own projects with ArduOne.
+After following this tutorial, you should be able to send a string of serial data from the ArduOne to a PC, and have a good starting point for your own projects with ArduOne.
 
 # Physical Connections
 ## Power
@@ -67,3 +67,4 @@ Now that the tool chain is installed, I'll guide you through the actual programm
 9. Go to the terminal window, and execute the following command: `make`. This command will compile the C-code, and flash the ArduOne.
 10. Alternatively you can execute the `make` commands separately to see what's happening, to do this, execute the following commands consecutively: `make compile`, `make erase`, `make flash`and `make clean`. It's also possible to execute the SDCC and FM commands manually from any terminal, FM can even be used with a GUI.
 11. On the ArduOne, flip all the DIP switches up again, and hit the reset button to start the newly flashed program.
+12. Open up your favourite terminal program (I suggest Hterm or Putty), set it to 19200 baud, hit reset on the ArduOne and you should see "Hello, World" being printed.
